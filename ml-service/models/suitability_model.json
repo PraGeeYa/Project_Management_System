@@ -1,0 +1,190 @@
+{
+  "features": [
+    "closest_paper",
+    "several_papers",
+    "topic_match",
+    "recent_work"
+  ],
+  "weights": [
+    0.7524537920126323,
+    0.20888678801510158,
+    0.9382816890771483,
+    0.4467095809974963
+  ],
+  "scale": [
+    0.04748417416540355,
+    0.01991810214699433,
+    0.13182778117307867,
+    0.02964530596058701
+  ],
+  "info": {
+    "reference": 17.396509925648026,
+    "trained_on": "Gold Standard Reviewer Assignment dataset (authorship)",
+    "researchers": 40,
+    "hidden_papers": 240,
+    "author_score_levels": {
+      "p10": 20.5,
+      "p25": 29.4,
+      "p50": 42.4
+    },
+    "find_the_author": {
+      "Random order": {
+        "Top-1": 0.017,
+        "Top-3": 0.046,
+        "MRR": 0.094,
+        "nDCG@5": 0.052
+      },
+      "Only closest_paper": {
+        "Top-1": 0.583,
+        "Top-3": 0.746,
+        "MRR": 0.686,
+        "nDCG@5": 0.682
+      },
+      "Only several_papers": {
+        "Top-1": 0.617,
+        "Top-3": 0.792,
+        "MRR": 0.716,
+        "nDCG@5": 0.732
+      },
+      "Only topic_match": {
+        "Top-1": 0.55,
+        "Top-3": 0.733,
+        "MRR": 0.659,
+        "nDCG@5": 0.656
+      },
+      "Only recent_work": {
+        "Top-1": 0.558,
+        "Top-3": 0.725,
+        "MRR": 0.663,
+        "nDCG@5": 0.654
+      },
+      "Gradient boosting": {
+        "Top-1": 0.604,
+        "Top-3": 0.767,
+        "MRR": 0.698,
+        "nDCG@5": 0.692
+      },
+      "Our model": {
+        "Top-1": 0.65,
+        "Top-3": 0.792,
+        "MRR": 0.736,
+        "nDCG@5": 0.732
+      }
+    },
+    "expert_ratings_error": {
+      "Only closest_paper": {
+        "error": 0.278,
+        "low": 0.236,
+        "high": 0.338
+      },
+      "Our model": {
+        "error": 0.269,
+        "low": 0.226,
+        "high": 0.335
+      },
+      "TPMS (published)": {
+        "error": 0.281,
+        "low": 0.237,
+        "high": 0.333
+      },
+      "SPECTER (published)": {
+        "error": 0.269,
+        "low": 0.216,
+        "high": 0.328
+      },
+      "SPECTER2 (published)": {
+        "error": 0.245,
+        "low": 0.197,
+        "high": 0.311
+      }
+    },
+    "allocation_test": {
+      "trials": 10,
+      "projects": 70,
+      "researchers": 40,
+      "places_each": 2,
+      "results": {
+        "one by one": {
+          "projects_allocated": 70.0,
+          "projects_left_out": 0.0,
+          "total_value": 4115.88,
+          "average_supervisor_score": 47.33,
+          "lowest_supervisor_score": 13.52,
+          "workload_spread": 0.269
+        },
+        "together, fairness 0": {
+          "projects_allocated": 70.0,
+          "projects_left_out": 0.0,
+          "total_value": 4529.24,
+          "average_supervisor_score": 52.09,
+          "lowest_supervisor_score": 14.3,
+          "workload_spread": 0.265
+        },
+        "together, fairness 0.3": {
+          "projects_allocated": 70.0,
+          "projects_left_out": 0.0,
+          "total_value": 4527.31,
+          "average_supervisor_score": 52.07,
+          "lowest_supervisor_score": 13.63,
+          "workload_spread": 0.238
+        },
+        "together, fairness 1": {
+          "projects_allocated": 70.0,
+          "projects_left_out": 0.0,
+          "total_value": 4522.1,
+          "average_supervisor_score": 52.01,
+          "lowest_supervisor_score": 13.15,
+          "workload_spread": 0.222
+        }
+      }
+    },
+    "repair_test": {
+      "trials": 20,
+      "projects": 70,
+      "leaving": 3,
+      "researchers": 40,
+      "results": {
+        "only broken teams change": {
+          "broken_teams": 11.25,
+          "teams_left_out": 0.0,
+          "other_teams_moved": 0.0,
+          "examiners_lost": 17.4,
+          "broken_teams_score": 34.68,
+          "total_value": 4236.52
+        },
+        "only broken teams change, panels seen": {
+          "broken_teams": 11.25,
+          "teams_left_out": 0.0,
+          "other_teams_moved": 0.0,
+          "examiners_lost": 3.2,
+          "broken_teams_score": 34.1,
+          "total_value": 4223.75
+        },
+        "our repair": {
+          "broken_teams": 11.25,
+          "teams_left_out": 0.0,
+          "other_teams_moved": 2.7,
+          "examiners_lost": 1.4,
+          "broken_teams_score": 35.89,
+          "total_value": 4230.96
+        },
+        "our repair, panels ignored": {
+          "broken_teams": 11.25,
+          "teams_left_out": 0.0,
+          "other_teams_moved": 2.15,
+          "examiners_lost": 18.4,
+          "broken_teams_score": 36.56,
+          "total_value": 4251.88
+        },
+        "allocate everything again": {
+          "broken_teams": 11.25,
+          "teams_left_out": 0.0,
+          "other_teams_moved": 16.05,
+          "examiners_lost": 47.6,
+          "broken_teams_score": 39.79,
+          "total_value": 4284.85
+        }
+      }
+    }
+  }
+}

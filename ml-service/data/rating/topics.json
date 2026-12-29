@@ -1,0 +1,149 @@
+{
+ "note": "Invented topics for lecturer ratings. Replace them with past SLIIT project topics if you get permission. Keep the ids unique, and do not change topics after ratings have started.",
+ "topics": [
+  {
+   "id": "T01",
+   "title": "Sinhala speech recognition for elderly users",
+   "keywords": "speech recognition, Sinhala, accessibility",
+   "abstract": "Elderly people find it hard to type in Sinhala on phones. This project trains a speech recognition model for Sinhala voice commands and tests it with elderly users."
+  },
+  {
+   "id": "T02",
+   "title": "Summarising legal documents in simple language",
+   "keywords": "natural language processing, summarisation, law",
+   "abstract": "Legal documents are long and hard to read. This project uses language models to create short summaries in simple words, and lawyers check if the summaries are correct."
+  },
+  {
+   "id": "T03",
+   "title": "Detecting rice pests from drone images",
+   "keywords": "computer vision, deep learning, agriculture",
+   "abstract": "Farmers see pest damage too late. This project trains a deep learning model to find pest damage in drone images of rice fields and shows the location on a map."
+  },
+  {
+   "id": "T04",
+   "title": "Reading handwritten prescriptions",
+   "keywords": "image recognition, handwriting, healthcare",
+   "abstract": "Pharmacists can misread handwritten prescriptions. This project recognises handwritten medicine names from photos and warns the pharmacist when the model is not sure."
+  },
+  {
+   "id": "T05",
+   "title": "Finding attacks in smart home networks",
+   "keywords": "network security, IoT, intrusion detection",
+   "abstract": "Smart home devices are easy to attack. This project studies network traffic from home devices and uses machine learning to detect unusual behaviour early."
+  },
+  {
+   "id": "T06",
+   "title": "Password habits of university students",
+   "keywords": "usable security, authentication, user study",
+   "abstract": "Many students reuse passwords. This project studies password habits with a survey and tests a tool that helps students choose safer login methods."
+  },
+  {
+   "id": "T07",
+   "title": "Low cost flood warning sensors",
+   "keywords": "Internet of Things, sensors, disaster management",
+   "abstract": "Villages near rivers need early flood warnings. This project builds low cost water level sensors that send alerts by mobile network and work on solar power."
+  },
+  {
+   "id": "T08",
+   "title": "Energy saving in classrooms with sensors",
+   "keywords": "IoT, smart building, energy",
+   "abstract": "Lights and air conditioners stay on in empty classrooms. This project uses sensors and automatic control to save energy, and measures the savings for one semester."
+  },
+  {
+   "id": "T09",
+   "title": "Predicting student dropout early",
+   "keywords": "learning analytics, prediction, education",
+   "abstract": "Universities notice struggling students too late. This project predicts dropout risk from attendance and online learning activity, and explains the risk to student advisers."
+  },
+  {
+   "id": "T10",
+   "title": "Teaching programming with a game",
+   "keywords": "game based learning, programming, education",
+   "abstract": "First year students find programming difficult. This project builds a game that teaches loops and functions, and compares test results with normal lessons."
+  },
+  {
+   "id": "T11",
+   "title": "Choosing software test cases automatically",
+   "keywords": "software testing, automation, code quality",
+   "abstract": "Running every test takes a long time. This project predicts which tests are most likely to fail after a code change and runs those tests first."
+  },
+  {
+   "id": "T12",
+   "title": "Measuring technical debt in open source projects",
+   "keywords": "software engineering, code metrics, maintenance",
+   "abstract": "Poor code slows teams down. This project measures code quality over time in open source projects and studies how it affects the speed of fixing bugs."
+  },
+  {
+   "id": "T13",
+   "title": "Sign language learning app",
+   "keywords": "human computer interaction, accessibility, mobile",
+   "abstract": "Few hearing people know sign language. This project designs a mobile app that teaches Sri Lankan sign language and tests it with deaf and hearing users."
+  },
+  {
+   "id": "T14",
+   "title": "Virtual reality for safety training",
+   "keywords": "virtual reality, training, user experience",
+   "abstract": "Safety training in real factories is risky and costly. This project builds virtual reality lessons for machine safety and measures how much workers remember."
+  },
+  {
+   "id": "T15",
+   "title": "Predicting dengue cases by district",
+   "keywords": "health informatics, forecasting, data science",
+   "abstract": "Hospitals need time to prepare for dengue. This project predicts weekly cases in each district from weather and past case data."
+  },
+  {
+   "id": "T16",
+   "title": "Chat support for student mental wellbeing",
+   "keywords": "wellbeing, chatbot, emotion detection",
+   "abstract": "Students do not always ask for help. This project studies a chat tool that notices signs of stress in text and guides students to university support services."
+  },
+  {
+   "id": "T17",
+   "title": "Tracing tea from farm to shop",
+   "keywords": "blockchain, supply chain, agriculture",
+   "abstract": "Buyers cannot check where tea comes from. This project uses blockchain to record each step from farm to shop and tests the cost and speed of the system."
+  },
+  {
+   "id": "T18",
+   "title": "Safe sharing of hospital records",
+   "keywords": "privacy, access control, health records",
+   "abstract": "Patients visit many hospitals but their records do not move with them. This project designs a system that shares records safely and lets patients control access."
+  },
+  {
+   "id": "T19",
+   "title": "Lower cloud costs with smart scaling",
+   "keywords": "cloud computing, resource management, prediction",
+   "abstract": "Companies pay for cloud servers they do not use. This project predicts demand and changes the number of servers automatically without slowing the application."
+  },
+  {
+   "id": "T20",
+   "title": "Moving old systems to microservices",
+   "keywords": "software architecture, microservices, migration",
+   "abstract": "Old business systems are hard to change. This project creates a step by step method and a tool that suggests how to split an old system into small services."
+  },
+  {
+   "id": "T21",
+   "title": "Better bus timetables",
+   "keywords": "optimisation, scheduling, transport",
+   "abstract": "Buses are crowded at some times and empty at others. This project uses passenger data and optimisation to create timetables that reduce waiting time."
+  },
+  {
+   "id": "T22",
+   "title": "Predicting tourist demand for small hotels",
+   "keywords": "business intelligence, forecasting, tourism",
+   "abstract": "Small hotels cannot plan staff and prices well. This project predicts bookings from past data, holidays and online searches, and shows the results in a dashboard."
+  },
+  {
+   "id": "T23",
+   "title": "Knowledge sharing in software companies",
+   "keywords": "knowledge management, information systems, organisations",
+   "abstract": "Knowledge is lost when staff leave. This project studies how software companies share knowledge and designs a system that helps new staff find experts."
+  },
+  {
+   "id": "T24",
+   "title": "Helping robots move in crowded places",
+   "keywords": "robotics, navigation, sensors",
+   "abstract": "Service robots stop or get lost in crowds. This project combines camera and distance sensors to help a small robot move safely around people indoors."
+  }
+ ]
+}

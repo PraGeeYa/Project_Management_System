@@ -1,0 +1,628 @@
+{
+ "note": "SAMPLE DATA. These lecturers, papers and projects are invented for development and demos.",
+ "lecturers": [
+  {
+   "id": "S01",
+   "name": "Prof. Alpha (sample)",
+   "role": "Professor",
+   "department": "Information Technology",
+   "interests": "machine learning; recommender systems; explainable AI",
+   "available": true,
+   "can_supervise": true,
+   "max_supervise": 2,
+   "current_supervise": 1,
+   "max_co_supervise": 2,
+   "current_co_supervise": 0,
+   "max_panels": 4,
+   "busy_slots": [],
+   "papers": [
+    {
+     "title": "Explainable recommendation of learning resources for university students",
+     "abstract": "We recommend learning resources to students using machine learning and explain each recommendation with feature contributions.",
+     "year": 2024
+    },
+    {
+     "title": "Hybrid recommender systems with sparse ratings",
+     "abstract": "Collaborative filtering and content based filtering are combined to improve recommendation for new users.",
+     "year": 2022
+    },
+    {
+     "title": "SHAP explanations for tree ensemble models in education",
+     "abstract": "Explainable AI methods show which features influence predictions of student performance.",
+     "year": 2023
+    },
+    {
+     "title": "Ranking models for expert finding",
+     "abstract": "Learning to rank methods match queries with experts using publication text.",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "name": "Dr. Bravo (sample)",
+   "role": "Senior Lecturer",
+   "department": "Information Technology",
+   "interests": "educational technology; learning analytics; student engagement",
+   "available": true,
+   "can_supervise": true,
+   "max_supervise": 3,
+   "current_supervise": 1,
+   "max_co_supervise": 3,
+   "current_co_supervise": 1,
+   "max_panels": 4,
+   "busy_slots": [],
+   "papers": [
+    {
+     "title": "Explainable recommendation of learning resources for university students",
+     "abstract": "We recommend learning resources to students using machine learning and explain each recommendation with feature contributions.",
+     "year": 2024
+    },
+    {
+     "title": "Learning analytics dashboards for early support of students",
+     "abstract": "Activity logs from a learning management system identify students who need support.",
+     "year": 2023
+    },
+    {
+     "title": "Fair assessment of individual contribution in student group projects",
+     "abstract": "Peer review and project activity data are combined to assess contribution in teams.",
+     "year": 2022
+    },
+    {
+     "title": "Gamified e-learning and student motivation",
+     "abstract": "Gamification increases engagement and motivation in online courses.",
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "name": "Dr. Charlie (sample)",
+   "role": "Senior Lecturer",
+   "department": "Computer Science",
+   "interests": "natural language processing; Sinhala language; text classification",
+   "available": true,
+   "can_supervise": true,
+   "max_supervise": 3,
+   "current_supervise": 1,
+   "max_co_supervise": 2,
+   "current_co_supervise": 0,
+   "max_panels": 4,
+   "busy_slots": [],
+   "papers": [
+    {
+     "title": "Sinhala sentiment analysis with transformer language models",
+     "abstract": "Transformer models are fine tuned to classify sentiment in Sinhala social media text.",
+     "year": 2024
+    },
+    {
+     "title": "Named entity recognition for low resource languages",
+     "abstract": "Cross lingual transfer improves entity recognition for Sinhala and Tamil text.",
+     "year": 2022
+    },
+    {
+     "title": "Emotion detection in short text messages",
+     "abstract": "Text classification detects emotion and stress in short messages.",
+     "year": 2023
+    },
+    {
+     "title": "A chatbot for answering student questions",
+     "abstract": "A conversational agent uses natural language processing to answer questions.",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "name": "Mr. Delta (sample)",
+   "role": "Lecturer",
+   "department": "Computer Systems Engineering",
+   "interests": "Internet of Things; sensors; smart agriculture",
+   "available": true,
+   "can_supervise": true,
+   "max_supervise": 3,
+   "current_supervise": 0,
+   "max_co_supervise": 3,
+   "current_co_supervise": 0,
+   "max_panels": 4,
+   "busy_slots": [],
+   "papers": [
+    {
+     "title": "Low cost IoT sensor network for greenhouse monitoring",
+     "abstract": "Soil moisture and temperature sensors send data to the cloud for irrigation control.",
+     "year": 2023
+    },
+    {
+     "title": "Smart irrigation with weather forecasts",
+     "abstract": "An IoT system schedules irrigation using soil sensors and weather data.",
+     "year": 2022
+    },
+    {
+     "title": "Energy efficient LoRa communication for farms",
+     "abstract": "LoRa wireless communication reduces energy use of field sensors.",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "name": "Dr. Echo (sample)",
+   "role": "Assistant Professor",
+   "department": "Computer Science",
+   "interests": "computer vision; deep learning; image classification",
+   "available": true,
+   "can_supervise": true,
+   "max_supervise": 3,
+   "current_supervise": 2,
+   "max_co_supervise": 2,
+   "current_co_supervise": 0,
+   "max_panels": 4,
+   "busy_slots": [
+    "TAF-1"
+   ],
+   "papers": [
+    {
+     "title": "Plant disease detection from leaf images with convolutional neural networks",
+     "abstract": "Deep learning classifies plant leaf disease from mobile phone images.",
+     "year": 2024
+    },
+    {
+     "title": "Medical image segmentation with small datasets",
+     "abstract": "Data augmentation improves segmentation of X-ray and MRI images.",
+     "year": 2023
+    },
+    {
+     "title": "Real time object detection on mobile devices",
+     "abstract": "A compressed neural network detects objects on mobile phones.",
+     "year": 2022
+    },
+    {
+     "title": "Face recognition for attendance",
+     "abstract": "Computer vision marks classroom attendance.",
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "name": "Ms. Foxtrot (sample)",
+   "role": "Lecturer",
+   "department": "Software Engineering",
+   "interests": "software testing; DevOps; code quality",
+   "available": true,
+   "can_supervise": true,
+   "max_supervise": 3,
+   "current_supervise": 1,
+   "max_co_supervise": 3,
+   "current_co_supervise": 0,
+   "max_panels": 4,
+   "busy_slots": [],
+   "papers": [
+    {
+     "title": "Predicting software defects from code metrics",
+     "abstract": "Machine learning predicts defects using code complexity and change history.",
+     "year": 2023
+    },
+    {
+     "title": "Automated test generation for web applications",
+     "abstract": "Test cases are generated automatically for web applications.",
+     "year": 2022
+    },
+    {
+     "title": "Continuous integration practices in student software projects",
+     "abstract": "GitHub activity shows how student teams use continuous integration.",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "name": "Prof. Golf (sample)",
+   "role": "Professor",
+   "department": "Computer Systems Engineering",
+   "interests": "cybersecurity; network security; intrusion detection",
+   "available": true,
+   "can_supervise": true,
+   "max_supervise": 3,
+   "current_supervise": 3,
+   "max_co_supervise": 2,
+   "current_co_supervise": 1,
+   "max_panels": 4,
+   "busy_slots": [],
+   "papers": [
+    {
+     "title": "Intrusion detection in IoT networks with machine learning",
+     "abstract": "Network traffic features train an intrusion detection model for IoT devices.",
+     "year": 2024
+    },
+    {
+     "title": "Phishing website detection using URL features",
+     "abstract": "Classification of phishing websites with URL and page features.",
+     "year": 2022
+    },
+    {
+     "title": "Ransomware behaviour analysis",
+     "abstract": "Dynamic analysis identifies ransomware behaviour in networks and hosts.",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "name": "Dr. Hotel (sample)",
+   "role": "Senior Lecturer",
+   "department": "Information Technology",
+   "interests": "human computer interaction; accessibility; user experience",
+   "available": true,
+   "can_supervise": true,
+   "max_supervise": 3,
+   "current_supervise": 1,
+   "max_co_supervise": 3,
+   "current_co_supervise": 1,
+   "max_panels": 4,
+   "busy_slots": [],
+   "papers": [
+    {
+     "title": "Accessible mobile interfaces for people with low vision",
+     "abstract": "User studies evaluate accessible mobile interface design for visually impaired users.",
+     "year": 2023
+    },
+    {
+     "title": "Usability evaluation of e-learning platforms",
+     "abstract": "Usability testing identifies interface problems in e-learning platforms.",
+     "year": 2022
+    },
+    {
+     "title": "Trust in AI explanations: a user study",
+     "abstract": "A user study measures how explanation design affects trust in AI recommendations.",
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "name": "Mr. India (sample)",
+   "role": "Lecturer",
+   "department": "Computer Systems Engineering",
+   "interests": "blockchain; distributed systems; identity",
+   "available": true,
+   "can_supervise": true,
+   "max_supervise": 2,
+   "current_supervise": 0,
+   "max_co_supervise": 2,
+   "current_co_supervise": 0,
+   "max_panels": 4,
+   "busy_slots": [],
+   "papers": [
+    {
+     "title": "Blockchain based verification of academic certificates",
+     "abstract": "Smart contracts store and verify university certificates on a blockchain.",
+     "year": 2023
+    },
+    {
+     "title": "Consensus protocols for private blockchains",
+     "abstract": "Performance of consensus protocols in distributed ledgers is compared.",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "name": "Dr. Juliet (sample)",
+   "role": "Senior Lecturer",
+   "department": "Information Technology",
+   "interests": "data science; health informatics; prediction",
+   "available": true,
+   "can_supervise": true,
+   "max_supervise": 3,
+   "current_supervise": 1,
+   "max_co_supervise": 2,
+   "current_co_supervise": 0,
+   "max_panels": 4,
+   "busy_slots": [],
+   "papers": [
+    {
+     "title": "Predicting dengue outbreaks with weather data",
+     "abstract": "Time series forecasting predicts dengue outbreaks from rainfall and temperature data.",
+     "year": 2023
+    },
+    {
+     "title": "Diabetes risk prediction with explainable machine learning",
+     "abstract": "Explainable machine learning predicts diabetes risk from patient health records.",
+     "year": 2024
+    },
+    {
+     "title": "Mental health monitoring from mobile data",
+     "abstract": "Mobile usage patterns are analysed to monitor stress and wellbeing.",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "name": "Ms. Kilo (sample)",
+   "role": "Lecturer",
+   "department": "Software Engineering",
+   "interests": "project management; agile; software teams",
+   "available": true,
+   "can_supervise": true,
+   "max_supervise": 3,
+   "current_supervise": 0,
+   "max_co_supervise": 3,
+   "current_co_supervise": 0,
+   "max_panels": 4,
+   "busy_slots": [],
+   "papers": [
+    {
+     "title": "Team formation in software engineering courses",
+     "abstract": "An optimisation algorithm forms balanced student teams using skills and preferences.",
+     "year": 2023
+    },
+    {
+     "title": "Agile project management for undergraduate projects",
+     "abstract": "Task tracking and milestones support undergraduate project teams.",
+     "year": 2022
+    },
+    {
+     "title": "Task allocation in software teams",
+     "abstract": "Tasks are assigned to members using skill and workload constraints.",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "name": "Dr. Lima (sample)",
+   "role": "Senior Lecturer",
+   "department": "Computer Science",
+   "interests": "optimisation; scheduling; operations research",
+   "available": true,
+   "can_supervise": true,
+   "max_supervise": 2,
+   "current_supervise": 1,
+   "max_co_supervise": 2,
+   "current_co_supervise": 0,
+   "max_panels": 4,
+   "busy_slots": [],
+   "papers": [
+    {
+     "title": "University timetable scheduling with integer programming",
+     "abstract": "Integer programming creates timetables with room and lecturer availability constraints.",
+     "year": 2023
+    },
+    {
+     "title": "Fair allocation of limited resources",
+     "abstract": "Optimisation models compare fairness and efficiency when allocating limited resources.",
+     "year": 2022
+    },
+    {
+     "title": "Vehicle routing for delivery services",
+     "abstract": "Metaheuristics optimise delivery vehicle routes.",
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "name": "Dr. Mike (sample)",
+   "role": "Senior Lecturer",
+   "department": "Software Engineering",
+   "interests": "cloud computing; microservices; software architecture",
+   "available": false,
+   "can_supervise": true,
+   "max_supervise": 3,
+   "current_supervise": 1,
+   "max_co_supervise": 2,
+   "current_co_supervise": 0,
+   "max_panels": 4,
+   "busy_slots": [],
+   "papers": [
+    {
+     "title": "Migrating monolithic systems to microservices",
+     "abstract": "Guidelines for software architecture migration to cloud microservices.",
+     "year": 2023
+    },
+    {
+     "title": "Auto scaling of cloud applications with workload prediction",
+     "abstract": "Workload prediction reduces cost of cloud applications.",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "name": "Ms. November (sample)",
+   "role": "Assistant Lecturer",
+   "department": "Information Technology",
+   "interests": "text mining; research trends",
+   "available": true,
+   "can_supervise": false,
+   "max_supervise": 0,
+   "current_supervise": 0,
+   "max_co_supervise": 3,
+   "current_co_supervise": 0,
+   "max_panels": 4,
+   "busy_slots": [],
+   "papers": [
+    {
+     "title": "Topic modelling of research publications to find emerging trends",
+     "abstract": "Topic models discover emerging research trends from publication abstracts.",
+     "year": 2024
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "P01",
+   "title": "Explainable recommendation of courses for undergraduates",
+   "keywords": "recommender systems, explainable AI, education",
+   "abstract": "A machine learning recommender suggests elective courses to university students and explains the reasons for each recommendation.",
+   "departments": [],
+   "slots": {
+    "TAF": "TAF-1",
+    "Proposal": "Proposal-1",
+    "PP1": "PP1-1",
+    "PP2": "PP2-1",
+    "Final Viva": "Final Viva-1"
+   }
+  },
+  {
+   "id": "P02",
+   "title": "Matching students with research experts using learning to rank",
+   "keywords": "expert finding, ranking, recommendation",
+   "abstract": "Publication text is used to rank experts for a student project and explain the ranking.",
+   "departments": [],
+   "slots": {
+    "TAF": "TAF-1",
+    "Proposal": "Proposal-1",
+    "PP1": "PP1-1",
+    "PP2": "PP2-1",
+    "Final Viva": "Final Viva-1"
+   }
+  },
+  {
+   "id": "P03",
+   "title": "Detecting tomato leaf disease with a mobile app",
+   "keywords": "deep learning, computer vision, agriculture",
+   "abstract": "Convolutional neural networks classify tomato leaf images and give farmers advice on a mobile phone.",
+   "departments": [],
+   "slots": {
+    "TAF": "TAF-1",
+    "Proposal": "Proposal-1",
+    "PP1": "PP1-1",
+    "PP2": "PP2-1",
+    "Final Viva": "Final Viva-1"
+   }
+  },
+  {
+   "id": "P04",
+   "title": "Smart irrigation for home gardens",
+   "keywords": "IoT, soil sensors, irrigation",
+   "abstract": "Soil moisture sensors and weather forecasts control irrigation through an IoT cloud system.",
+   "departments": [],
+   "slots": {
+    "TAF": "TAF-1",
+    "Proposal": "Proposal-1",
+    "PP1": "PP1-1",
+    "PP2": "PP2-1",
+    "Final Viva": "Final Viva-1"
+   }
+  },
+  {
+   "id": "P05",
+   "title": "Sinhala fake news detection",
+   "keywords": "natural language processing, Sinhala, text classification",
+   "abstract": "Transformer language models classify Sinhala news text on social media as real or fake.",
+   "departments": [],
+   "slots": {
+    "TAF": "TAF-2",
+    "Proposal": "Proposal-2",
+    "PP1": "PP1-2",
+    "PP2": "PP2-2",
+    "Final Viva": "Final Viva-2"
+   }
+  },
+  {
+   "id": "P06",
+   "title": "Detecting attacks on smart home devices",
+   "keywords": "intrusion detection, IoT, network security",
+   "abstract": "Machine learning finds attacks in network traffic from smart home IoT devices.",
+   "departments": [],
+   "slots": {
+    "TAF": "TAF-2",
+    "Proposal": "Proposal-2",
+    "PP1": "PP1-2",
+    "PP2": "PP2-2",
+    "Final Viva": "Final Viva-2"
+   }
+  },
+  {
+   "id": "P07",
+   "title": "Early detection of student stress from weekly reflections",
+   "keywords": "emotion detection, wellbeing, learning analytics",
+   "abstract": "Text classification detects emotion in student reflections to support student wellbeing early.",
+   "departments": [],
+   "slots": {
+    "TAF": "TAF-2",
+    "Proposal": "Proposal-2",
+    "PP1": "PP1-2",
+    "PP2": "PP2-2",
+    "Final Viva": "Final Viva-2"
+   }
+  },
+  {
+   "id": "P08",
+   "title": "Fair scheduling of final year project presentations",
+   "keywords": "scheduling, optimisation, availability",
+   "abstract": "Integer programming schedules presentations with lecturer availability and fair workload constraints.",
+   "departments": [],
+   "slots": {
+    "TAF": "TAF-2",
+    "Proposal": "Proposal-2",
+    "PP1": "PP1-2",
+    "PP2": "PP2-2",
+    "Final Viva": "Final Viva-2"
+   }
+  },
+  {
+   "id": "P09",
+   "title": "Accessible e-learning for students with low vision",
+   "keywords": "accessibility, user experience, e-learning",
+   "abstract": "An accessible e-learning interface is designed and evaluated with visually impaired students.",
+   "departments": [],
+   "slots": {
+    "TAF": "TAF-3",
+    "Proposal": "Proposal-3",
+    "PP1": "PP1-3",
+    "PP2": "PP2-3",
+    "Final Viva": "Final Viva-3"
+   }
+  },
+  {
+   "id": "P10",
+   "title": "Verifying internship records with blockchain",
+   "keywords": "blockchain, smart contracts, certificates",
+   "abstract": "Smart contracts store internship records so employers can verify them.",
+   "departments": [],
+   "slots": {
+    "TAF": "TAF-3",
+    "Proposal": "Proposal-3",
+    "PP1": "PP1-3",
+    "PP2": "PP2-3",
+    "Final Viva": "Final Viva-3"
+   }
+  },
+  {
+   "id": "P11",
+   "title": "Predicting defects in student software projects",
+   "keywords": "software defects, GitHub, machine learning",
+   "abstract": "GitHub activity and code metrics are used to predict defects in student team projects.",
+   "departments": [
+    "Software Engineering",
+    "Information Technology"
+   ],
+   "slots": {
+    "TAF": "TAF-3",
+    "Proposal": "Proposal-3",
+    "PP1": "PP1-3",
+    "PP2": "PP2-3",
+    "Final Viva": "Final Viva-3"
+   }
+  },
+  {
+   "id": "P12",
+   "title": "Predicting quantum circuit noise",
+   "keywords": "quantum computing, qubits, noise",
+   "abstract": "Error rates of quantum circuits are estimated for superconducting qubits.",
+   "departments": [],
+   "slots": {
+    "TAF": "TAF-3",
+    "Proposal": "Proposal-3",
+    "PP1": "PP1-3",
+    "PP2": "PP2-3",
+    "Final Viva": "Final Viva-3"
+   }
+  }
+ ]
+}

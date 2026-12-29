@@ -1,0 +1,7 @@
+# Extra packages for the supervisor component (scripts and tests).
+# Install requirements.txt first.
+requests
+beautifulsoup4
+pytest
+httpx
+psycopg[binary,pool]
